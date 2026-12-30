@@ -1,0 +1,30 @@
+{
+  "project": "Health AI Testing Lab",
+  "version": "1.0",
+  "edition": "Educational release",
+  "creator_and_project_owner": "Vaibhav Lande",
+  "implementation": "AI-assisted implementation; third-party credits and existing rights preserved",
+  "provenance_record_date": "2026-12-30",
+  "release_date": "2026-12-30",
+  "repository": "https://github.com/vaibhavlande54/health-ai-testing-lab",
+  "live_url": "https://vaibhavlande54.github.io/health-ai-testing-lab/",
+  "recorded_release_commit": "4b068574c2966abbb5a4d93000ef766dad76ad97",
+  "release_history": [
+    {
+      "commit": "4b068574c2966abbb5a4d93000ef766dad76ad97",
+      "summary": "Educational release published with Go WASM and Python ML"
+    }
+  ],
+  "license": "GPL-3.0-only for original project code. Go runtime notices preserved separately.",
+  "rights": "Copyright (c) 2026 Vaibhav Lande for original project work. Go runtime and other third-party components retain their respective notices and rights.",
+  "release_scope": "All tracked original release files and newly added provenance documents, excluding only SOURCE-SHA256SUMS.txt itself.",
+  "description": "Python/scikit-learn training on 7,200 synthetic rows, six trained classifiers, and Go WebAssembly browser inference and evaluation. Fictional, unitless inputs and labels only; no patient data, clinical prediction, diagnosis or medical advice.",
+  "verified_release_test_evidence": [
+    "8 WebAssembly test groups passed.",
+    "96 Python-to-Go prediction parity checks, 24 preset checks, 60 threshold sweeps, 96 synthetic corner checks and 12 evaluation crosschecks.",
+    "Native Go tests passed; live browser Go engine readiness verified.",
+    "38 files of the original published release verified. No APK was shipped."
+  ],
+  "android_apk": null,
+  "integrity_note": "SHA-256 manifests and Git history document file integrity and recorded provenance; neither constitutes legal registration or conclusive proof of ownership."
+}

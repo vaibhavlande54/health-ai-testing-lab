@@ -1,5 +1,7 @@
 # Health AI Testing Lab v1.0
 
+[Release and authorship record](RELEASE.md) · [Live release record](https://vaibhavlande54.github.io/health-ai-testing-lab/release.html) · [Citation](CITATION.cff)
+
 **Created by Vaibhav Lande. Educational release. Licensed GPL v3.**
 
 [Open the live lab](https://vaibhavlande54.github.io/health-ai-testing-lab/) · [Model card](MODEL-CARD.md) · [Research](RESEARCH.md) Real machine learning, implemented with Python for training and Go for model inference and evaluation. No patient data or clinical diagnosis.

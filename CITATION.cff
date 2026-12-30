@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Health AI Testing Lab"
+type: software
+authors:
+  - given-names: Vaibhav
+    family-names: Lande
+version: "1.0"
+date-released: 2026-12-30
+repository-code: "https://github.com/vaibhavlande54/health-ai-testing-lab"
+url: "https://vaibhavlande54.github.io/health-ai-testing-lab/"

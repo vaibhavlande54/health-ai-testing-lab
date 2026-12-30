@@ -1,0 +1,3 @@
+Health AI Testing Lab — Copyright (c) 2026 Vaibhav Lande.
+Original source is licensed under GNU GPL v3 only. See LICENSE.
+Go runtime third-party copyright and license are preserved separately.
